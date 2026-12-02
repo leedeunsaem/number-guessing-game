@@ -14,11 +14,14 @@
   <p>1부터 100 사이의 숫자를 맞혀 보세요!</p>
 
   <input type="number" id="guess"
-         placeholder="숫자를 입력하세요">
+       placeholder="숫자를 입력하세요">
 
-  <button>정답 확인</button>
+<button onclick="checkAnswer()">정답 확인</button>
+
+<button onclick="restartGame()">다시 시작</button>
 
   <p id="message">게임을 시작해 보세요!</p>
-
+  <script src="script.js"></script>
+  
 </body>
 </html>
